@@ -1,1 +1,2 @@
-# Trabajo_final_intro_python
+Carlos Barlo
+origami1535@gmail.com
